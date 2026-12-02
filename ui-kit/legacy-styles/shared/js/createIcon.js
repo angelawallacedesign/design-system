@@ -1,4 +1,4 @@
-import { icons } from '../../js/icons.js'
+import { icons } from './icons.js'
 
 const svgNS = 'http://www.w3.org/2000/svg'
 

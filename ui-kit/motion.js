@@ -1,12 +1,12 @@
 // Documentation only: production motion remains owned by its existing sources.
-import { initSurfaceMotion } from "../awd-lab/modules/shared/interaction-engine.js";
+import { initSurfaceMotion } from "./legacy-styles/awd-lab/modules/shared/interaction-engine.js";
 
 export const motion = [
   {
     id: "awd-motion-surface-tilt", name: "Surface Tilt",
     description: "Pointer-responsive 3D transformation",
-    source: "../awd-lab/modules/shared/interaction-engine.js",
-    css: "../awd-lab/modules/surface-node/surface-node.css",
+    source: "legacy-styles/awd-lab/modules/shared/interaction-engine.js",
+    css: "legacy-styles/awd-lab/modules/surface-node/surface-node.css",
     selector: "initSurfaceMotion() · .sn-surface-node__motion",
     preview: `<div class="kit-toolbar kit-surface-controls">
       <label for="kit-surface-orientation">Orientation</label>
@@ -18,9 +18,9 @@ export const motion = [
       <div class="sn-surface-node__motion" data-kit-surface>
         <div class="sn-surface-node__orientation" data-sn-orientation>
           <div class="sn-surface-node__content">
-            <img class="sn-surface-node__face" data-sn-flat src="../awd-lab/assets/surface/surface_flat.svg" alt="Flat Surface face">
-            <img class="sn-surface-node__face" data-sn-face src="../awd-lab/assets/surface/surface_face.svg" alt="Surface face">
-            <img class="sn-surface-node__edge" data-sn-edge src="../awd-lab/assets/surface/surface_edge.svg" alt="">
+            <img class="sn-surface-node__face" data-sn-flat src="legacy-styles/awd-lab/assets/surface/surface_flat.svg" alt="Flat Surface face">
+            <img class="sn-surface-node__face" data-sn-face src="legacy-styles/awd-lab/assets/surface/surface_face.svg" alt="Surface face">
+            <img class="sn-surface-node__edge" data-sn-edge src="legacy-styles/awd-lab/assets/surface/surface_edge.svg" alt="">
           </div>
         </div>
       </div>
@@ -44,7 +44,7 @@ export const motion = [
   {
     id: "awd-motion-shimmer", name: "Shimmer",
     description: "Moving highlight effect",
-    source: "../css/components.css", selector: ".cta-btn::before · .cta-btn:hover::before",
+    source: "legacy-styles/css/components.css", selector: ".cta-btn::before · .cta-btn:hover::before",
     preview: '<button class="cta-btn xl" type="button" aria-describedby="kit-shimmer-help">Hover for shimmer</button><p id="kit-shimmer-help" class="kit-source">Move the pointer off and on to replay. This production highlight responds to hover only.</p>',
     specs: [
       ["Purpose", "Sweep an accent highlight across a surface."],
@@ -60,7 +60,7 @@ export const motion = [
   {
     id: "awd-motion-press-feedback", name: "Press Feedback",
     description: "Press-and-release movement",
-    source: "../css/components.css", selector: ".cta-btn · .cta-btn:active",
+    source: "legacy-styles/css/components.css", selector: ".cta-btn · .cta-btn:active",
     preview: '<button class="cta-btn xl" type="button">Press and release</button>',
     specs: [
       ["Purpose", "Confirm a pressed control with a small displacement."],

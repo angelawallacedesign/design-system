@@ -1,6 +1,6 @@
 import { motion, initializeMotionPreviews } from "./motion.js";
 import { components } from "./components.js";
-import { initializeIcons } from "../shared/js/createIcon.js";
+import { initializeIcons } from "./legacy-styles/shared/js/createIcon.js";
 
 const rows = document.querySelector("#kit-rows");
 const search = document.querySelector("#kit-search");
@@ -8,9 +8,9 @@ const kind = document.querySelector("#kit-kind");
 const count = document.querySelector("#kit-count");
 
 const previews = {
-  primary: '<a class="primary-btn intro" href="../index.html#work">Featured work</a><button class="primary-btn small" type="button">Contact</button>',
-  "text-link": '<a class="text-link" href="../index.html#about">LinkedIn Profile ↗</a>',
-  cta: '<a class="cta-btn xl" href="../work/">View all projects <span aria-hidden="true">↗</span></a>',
+  primary: '<a class="primary-btn intro" href="">Featured work</a><button class="primary-btn small" type="button">Contact</button>',
+  "text-link": '<a class="text-link" href="">LinkedIn Profile ↗</a>',
+  cta: '<a class="cta-btn xl" href="">View all projects <span aria-hidden="true">↗</span></a>',
   heading: '<h2 class="section-heading medium"><span class="heading-main">About</span> <span class="heading-accent">me</span></h2>',
   card: '<div class="cards"><article class="card"><h3>DESIGN</h3><ul><li>Visual Design</li><li>Product Design</li><li>Interface Design</li></ul></article></div>',
   icon: '<span class="icon" data-icon="arrow" aria-label="Arrow"></span>',
