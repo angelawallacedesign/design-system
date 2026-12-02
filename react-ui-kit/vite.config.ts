@@ -4,7 +4,10 @@ import react from '@vitejs/plugin-react';
 export default defineConfig({
   plugins: [react()],
   server: {
-    port: 5173,
-    open: true
+    open: true,
+    fs: {
+      allow: ['.', '../contract', '../web-ui-kit']
+    }
   }
 });
+

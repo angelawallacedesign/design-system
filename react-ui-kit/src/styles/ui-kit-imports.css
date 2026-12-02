@@ -1,0 +1,29 @@
+/* Exact cascade order from your HTML UI Kit.
+   NOTE: If using a standalone repo, copy your shared/, css/, modules/, awd-lab/,
+   and docs/ui-kit.css folders into public/legacy-assets/ or src/legacy-styles/
+   and update these relative paths accordingly. */
+
+/* src/styles/ui-kit-imports.css */
+@import "../../../web-ui-kit/legacy-styles/shared/css/global-tokens.css";
+@import "../../../web-ui-kit/legacy-styles/shared/css/global-components.css";
+@import "../../../web-ui-kit/legacy-styles/shared/css/utilities.css";
+@import "../../../web-ui-kit/legacy-styles/shared/css/motion.css";
+@import "../../../web-ui-kit/legacy-styles/css/tokens.css";
+@import "../../../web-ui-kit/legacy-styles/css/main.css";
+@import "../../../web-ui-kit/legacy-styles/css/components.css";
+@import "../../../web-ui-kit/legacy-styles/css/awd-design-system.css";
+@import "../../../web-ui-kit/legacy-styles/css/work-gallery.css";
+@import "../../../web-ui-kit/legacy-styles/css/case-study-layout.css";
+@import "../../../web-ui-kit/legacy-styles/css/navigation-drawer.css";
+@import "../../../web-ui-kit/legacy-styles/modules/progress-pagination/progress-pagination.css";
+@import "../../../web-ui-kit/legacy-styles/modules/contact-form/contact-form.css";
+@import "../../../web-ui-kit/legacy-styles/awd-lab/modules/surface-node/surface-node.css";
+@import "../../../web-ui-kit/ui-kit.css";
+
+/* Ensure React UI Kit shell stays visible without portfolio-clean JS reveal triggers */
+html, body, #root, main {
+  opacity: 1 !important;
+  visibility: visible !important;
+  color: var(--color-ink, #111827);
+  background-color: var(--color-surface, #ffffff);
+}

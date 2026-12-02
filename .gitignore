@@ -1,3 +1,15 @@
 # macOS system files
 .DS_Store
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local configuration files
+*.local
+
+# Excluded assets
 src/legacy-styles/awd-lab/assets/angela-profile_490h_2x.webp
+
