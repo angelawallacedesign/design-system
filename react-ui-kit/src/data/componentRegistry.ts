@@ -35,7 +35,7 @@ export interface ComponentRegistryEntry extends ContractEntry {
 }
 
 export const GITHUB_REPO_BASE =
-  'https://github.com/angelawallacedesign';
+  'https://github.com/angelawallacedesign/design-system';
 
 export const PORTFOLIO_LIVE_BASE = 'https://angelawallace.net';
 
@@ -95,7 +95,7 @@ export const initialComponentRegistry: ComponentRegistryEntry[] = (
   contractComponents as ManifestItem[]
 ).map((item) => {
   const reactExportName = toPascalCase(item.id);
-  const repoPath = `react-ui-kit/src/components/${reactExportName}`;
+  const repoPath = `react-ui-kit/src/components/${reactExportName}/${reactExportName}.tsx`;
   const figmaUrl = item.figma && item.figma.trim() !== '' ? item.figma : null;
   const figmaNodeId = figmaUrl ? extractFigmaNodeId(figmaUrl) : null;
   const kitVersion: KitVersion = 'AWD 2.0';
