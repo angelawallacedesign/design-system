@@ -8,8 +8,7 @@ const kind = document.querySelector("#kit-kind");
 const count = document.querySelector("#kit-count");
 
 const previews = {
-  primary: '<a class="primary-btn intro" href="">Featured work</a><button class="primary-btn small" type="button">Contact</button>',
-  "text-link": '<a class="text-link" href="">LinkedIn Profile ↗</a>',
+  primary: ` <a class="awd-button primary lg" data-awd-id="awd-button" data-awd-appearance="primary" data-awd-size="lg" href="" >Featured work</a> <button class="awd-button primary sm" data-awd-id="awd-button" data-awd-appearance="primary" data-awd-size="sm" type="button" >Contact</button> `,
   cta: '<a class="cta-btn xl" href="">View all projects <span aria-hidden="true">↗</span></a>',
   heading: '<h2 class="section-heading medium"><span class="heading-main">About</span> <span class="heading-accent">me</span></h2>',
   card: '<div class="cards"><article class="card"><h3>DESIGN</h3><ul><li>Visual Design</li><li>Product Design</li><li>Interface Design</li></ul></article></div>',

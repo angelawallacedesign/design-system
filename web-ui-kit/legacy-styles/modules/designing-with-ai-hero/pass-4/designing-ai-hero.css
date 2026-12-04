@@ -319,7 +319,7 @@
   animation: designing-ai-copy-enter var(--dai-content-duration) var(--dai-content-ease) var(--dai-content-copy-delay) both;
 }
 
-.designing-ai-hero__cta.primary-btn {
+.designing-ai-hero__cta.awd-button.primary {
   align-self: start;
   display: inline-block;
   margin-top: clamp(0.8rem, 2svh, 1rem);
@@ -336,22 +336,22 @@
     box-shadow 150ms ease;
 }
 
-.designing-ai-hero__cta.primary-btn::before,
-.designing-ai-hero__cta.primary-btn::after {
+.designing-ai-hero__cta.awd-button.primary::before,
+.designing-ai-hero__cta.awd-button.primary::after {
   content: "";
   position: absolute;
   inset: 0;
   pointer-events: none;
 }
 
-.designing-ai-hero__cta.primary-btn::before {
+.designing-ai-hero__cta.awd-button.primary::before {
   z-index: -1;
   background: linear-gradient(112deg, transparent 36%, color-mix(in srgb, var(--color-accent) 22%, transparent) 50%, transparent 64%);
   transform: translateX(-125%);
   transition: transform 360ms var(--dai-content-ease);
 }
 
-.designing-ai-hero__cta.primary-btn::after {
+.designing-ai-hero__cta.awd-button.primary::after {
   border: 1px solid var(--color-accent);
   opacity: 0;
   transform: scaleX(0.25);
@@ -364,26 +364,26 @@
   z-index: 1;
 }
 
-.designing-ai-hero__cta.primary-btn:hover {
+.designing-ai-hero__cta.awd-button.primary:hover {
   translate: -0.125rem -0.125rem;
 }
 
-.designing-ai-hero__cta.primary-btn:hover::before {
+.designing-ai-hero__cta.awd-button.primary:hover::before {
   transform: translateX(125%);
 }
 
-.designing-ai-hero__cta.primary-btn:hover::after,
-.designing-ai-hero__cta.primary-btn:focus-visible::after {
+.designing-ai-hero__cta.awd-button.primary:hover::after,
+.designing-ai-hero__cta.awd-button.primary:focus-visible::after {
   opacity: 1;
   transform: scaleX(1);
 }
 
-.designing-ai-hero__cta.primary-btn:focus-visible {
+.designing-ai-hero__cta.awd-button.primary:focus-visible {
   outline: 2px solid var(--color-focus, var(--color-accent));
   outline-offset: 4px;
 }
 
-.designing-ai-hero__cta.primary-btn:active {
+.designing-ai-hero__cta.awd-button.primary:active {
   translate: 0.08rem 0.08rem;
   box-shadow: none;
 }
@@ -394,8 +394,8 @@
   top: -0.35rem;
 }
 
-.designing-ai-hero__cta.primary-btn:hover .designing-ai-sparkle--cta,
-.designing-ai-hero__cta.primary-btn:focus-visible .designing-ai-sparkle--cta {
+.designing-ai-hero__cta.awd-button.primary:hover .designing-ai-sparkle--cta,
+.designing-ai-hero__cta.awd-button.primary:focus-visible .designing-ai-sparkle--cta {
   animation: designing-ai-cta-sparkle 540ms var(--dai-content-ease) both;
 }
 
@@ -889,7 +889,7 @@
     line-height: 1.42;
   }
 
-  .designing-ai-hero__cta.primary-btn {
+  .designing-ai-hero__cta.awd-button.primary {
     margin-top: 1rem;
     padding: 1rem 1.5rem;
     font-size: 1.05rem;
@@ -933,7 +933,7 @@
   .designing-ai-hero__eyebrow,
   .designing-ai-hero__title.section-heading,
   .designing-ai-hero__copy,
-  .designing-ai-hero__cta.primary-btn {
+  .designing-ai-hero__cta.awd-button.primary {
     animation: none;
     clip-path: none;
     opacity: 1;
@@ -946,16 +946,16 @@
     transform: none;
   }
 
-  .designing-ai-hero__cta.primary-btn {
+  .designing-ai-hero__cta.awd-button.primary {
     transition: none;
   }
 
-  .designing-ai-hero__cta.primary-btn:hover,
-  .designing-ai-hero__cta.primary-btn:active {
+  .designing-ai-hero__cta.awd-button.primary:hover,
+  .designing-ai-hero__cta.awd-button.primary:active {
     translate: none;
   }
 
-  .designing-ai-hero__cta.primary-btn::before,
+  .designing-ai-hero__cta.awd-button.primary::before,
   .designing-ai-sparkle--cta,
   .designing-ai-sparkle--field-one,
   .designing-ai-sparkle--field-two,

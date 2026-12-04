@@ -1,9 +1,29 @@
+import {
+  AWD_BUTTON_APPEARANCES,
+  AWD_BUTTON_SIZES,
+  AWD_BUTTON_STATES,
+} from './schema';
 import type { ManifestItem } from './schema';
 
 // Versioned UI Kit manifest. IDs remain stable when names or selectors change.
 // Add a Figma component URL after placing the same ID in its Description field.
 export const components: ManifestItem[] = [
-  { id: "awd-button-primary", name: "Primary button", kind: "Component", selector: ".primary-btn", source: "css/components.css", variants: "Default, intro, small; hover, focus", preview: "primary", figma: "", review: "Not reviewed" },
+  {
+  id: "awd-button",
+  name: "Button",
+  kind: "Component",
+  selector: ".awd-button",
+  source: "css/components.css",
+  variants: "primary; sm, lg, xl; default, hover, focus, disabled",
+  properties: {
+    appearance: AWD_BUTTON_APPEARANCES,
+    size: AWD_BUTTON_SIZES,
+    state: AWD_BUTTON_STATES,
+  },
+  preview: "primary",
+  figma: "",
+  review: "Not reviewed",
+  },
   { id: "awd-link-text", name: "Text link", kind: "Component", selector: ".text-link", source: "css/components.css", variants: "Default, hover, focus", preview: "text-link", figma: "", review: "Not reviewed" },
   { id: "awd-button-cta", name: "CTA button", kind: "Component", selector: ".cta-btn.xl", source: "css/components.css", variants: "XL; hover, focus, active", preview: "cta", figma: "", review: "Not reviewed" },
   { id: "awd-heading-section", name: "Section heading", kind: "Component", selector: ".section-heading", source: "css/components.css", variants: "Display, large, medium; accent text", preview: "heading", figma: "", review: "Not reviewed" },

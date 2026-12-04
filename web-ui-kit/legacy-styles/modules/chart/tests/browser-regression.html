@@ -62,7 +62,7 @@
       assert(getComputedStyle(close).padding === "12px" && Math.abs(buttonBox.width - buttonBox.height) < 1, "close hit area is not circular");
       assert(Math.abs((buttonBox.left + buttonBox.width / 2) - (chartButtonBox.left + chartButtonBox.width / 2)) < 1, "close X shifts horizontally");
       assert(Math.abs((buttonBox.top + buttonBox.height / 2) - (chartButtonBox.top + chartButtonBox.height / 2)) < 1, "close X shifts vertically");
-      assert(cta.classList.contains("primary-btn") && cta.classList.contains("small"), "project link is not the primary button component");
+      assert( cta.classList.contains("awd-button") && cta.classList.contains("primary") && cta.classList.contains("sm"), "project link is not the primary button component" );
       assert(getComputedStyle(cta).backgroundColor === "rgb(0, 0, 0)" && getComputedStyle(cta).textDecorationLine === "none", "primary button presentation missing");
       assert(getComputedStyle(triangle.querySelector("polygon")).fill === "rgba(0, 0, 0, 0.35)", "triangle fill differs from AWD Lab");
       assert(getComputedStyle(triangle).opacity === "1", "triangle final opacity changed");

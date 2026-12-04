@@ -7,6 +7,10 @@ import type {
   ManifestItem,
 } from '../../../contract/schema';
 
+// Add new React component imports under this line.
+import { AWDButton } from '../components/AWDButton';
+
+
 export type SyncState =
   | 'idle'
   | 'syncing'
@@ -31,14 +35,18 @@ export interface ComponentRegistryEntry extends ContractEntry {
 }
 
 export const GITHUB_REPO_BASE =
-  'https://github.com';
+  'https://github.com/angelawallacedesign';
 
 export const PORTFOLIO_LIVE_BASE = 'https://angelawallace.net';
 
 function toPascalCase(id: string): string {
   return id
     .split('-')
-    .map((segment) => segment.charAt(0).toUpperCase() + segment.slice(1))
+    .map((part) =>
+      part === 'awd'
+        ? 'AWD'
+        : part.charAt(0).toUpperCase() + part.slice(1)
+    )
     .join('');
 }
 
@@ -53,7 +61,35 @@ function resolveLiveUrl(live?: string): string | null {
   return `${PORTFOLIO_LIVE_BASE}/${live.replace(/^\.\.\//, '')}`;
 }
 
-const reactComponentPreviews: Record<string, () => React.ReactNode> = {};
+// Add each new React component inside of reactComponentPreviews {}
+const reactComponentPreviews: Record<string, () => React.ReactNode> = {
+'awd-button': () =>
+  React.createElement(
+    'div',
+    {
+      style: {
+        display: 'flex',
+        flexWrap: 'wrap',
+        gap: '0.75rem',
+        alignItems: 'center',
+      },
+    },
+    React.createElement(AWDButton, {
+      appearance: 'primary',
+      size: 'lg',
+      href: '#featured-work',
+      onClick: (e: React.MouseEvent<HTMLAnchorElement>) =>
+        e.preventDefault(),
+      children: 'Featured work',
+    }),
+    React.createElement(AWDButton, {
+      appearance: 'primary',
+      size: 'sm',
+      type: 'button',
+      children: 'Contact',
+    })
+  ),
+};
 
 export const initialComponentRegistry: ComponentRegistryEntry[] = (
   contractComponents as ManifestItem[]
@@ -74,6 +110,7 @@ export const initialComponentRegistry: ComponentRegistryEntry[] = (
     lifecycle,
     reactExportName,
     repoPath,
+    reactRepoPath: repoPath,
     githubUrl: `${GITHUB_REPO_BASE}/${repoPath}`,
     figmaUrl,
     figmaNodeId,

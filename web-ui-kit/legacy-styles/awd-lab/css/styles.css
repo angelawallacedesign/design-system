@@ -231,7 +231,7 @@ img, svg { max-width: 100%; height: auto; display: block; }
 }
 
 /* PRIMARY BUTTON */
-.primary-btn {
+.awd-button.primary {
   appearance: none;
   background-color: #000;
   border: 0;
@@ -244,14 +244,14 @@ img, svg { max-width: 100%; height: auto; display: block; }
   font-size: 1.5rem;
   text-transform: uppercase;
 }
-.primary-btn:focus-visible {
+.awd-button.primary:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
   background-color: #fff;
   color: #000;
 }
 
-.primary-btn:hover {
+.awd-button.primary:hover {
   color: #000;
   background-color: #fff;
   box-shadow: 0 1px 2.4px rgba(0, 0, 0, 0.25);

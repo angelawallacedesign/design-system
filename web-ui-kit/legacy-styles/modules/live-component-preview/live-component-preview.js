@@ -119,7 +119,7 @@ if (preview) {
   }
 
   const sharedSheet = [...document.styleSheets].find(sheet => sheet.href && new URL(sheet.href).pathname.endsWith('/css/components.css'));
-  const primaryRules = [...(sharedSheet?.cssRules || [])].filter(rule => rule.selectorText && /^\.primary-btn(?::|\s*\{|\.|$)/.test(rule.selectorText));
+  const primaryRules = [...(sharedSheet?.cssRules || [])].filter(rule => rule.selectorText && /^\.awd-button.primary(?::|\s*\{|\.|$)/.test(rule.selectorText));
   const ruleFor = selector => primaryRules.find(rule => rule.selectorText === selector);
 
   function markup() {
@@ -160,11 +160,11 @@ if (preview) {
   function renderSource(animate = true) {
     if (tab === 'html') sourceText = markup();
     if (tab === 'css') {
-      const selectors = ['.primary-btn'];
-      if (state === 'small') selectors.push('.primary-btn.small');
-      if (state === 'hover') selectors.push('.primary-btn:hover:not(:disabled)');
-      if (state === 'focus') selectors.push('.primary-btn:focus-visible');
-      if (state === 'disabled') selectors.push('.primary-btn:disabled');
+      const selectors = ['.awd-button.primary'];
+      if (state === 'small') selectors.push('.awd-button.primary.sm');
+      if (state === 'hover') selectors.push('.awd-button.primary:hover:not(:disabled)');
+      if (state === 'focus') selectors.push('.awd-button.primary:focus-visible');
+      if (state === 'disabled') selectors.push('.awd-button.primary:disabled');
       sourceText = '/* Shared source: /css/components.css */\n' + selectors.map(selector => authoredRules.get(selector) || ruleFor(selector)?.cssText).filter(Boolean).join('\n\n');
     }
     if (tab === 'tokens') sourceText = '/* Live values · shared/css/global-tokens.css\n   Geometry comes from the component CSS. */\n' + measurements().map(([name, value]) => `${name}: ${value};`).join('\n');
@@ -213,7 +213,7 @@ if (preview) {
     button.disabled = state === 'disabled';
     // Apply the actual shared pseudo-class declarations for a persistent preview.
     // This keeps the simulation in sync when the production button CSS changes.
-    const selector = state === 'hover' ? '.primary-btn:hover:not(:disabled)' : state === 'focus' ? '.primary-btn:focus-visible' : null;
+    const selector = state === 'hover' ? '.awd-button.primary:hover:not(:disabled)' : state === 'focus' ? '.awd-button.primary:focus-visible' : null;
     const rule = selector && ruleFor(selector);
     if (rule) for (const property of rule.style) button.style.setProperty(property, rule.style.getPropertyValue(property));
     states.forEach(control => control.setAttribute('aria-pressed', String(control.dataset.previewState === state)));
@@ -303,7 +303,7 @@ if (preview) {
   fetch(new URL('../../css/components.css', import.meta.url))
     .then(response => { if (!response.ok) throw new Error('Shared source unavailable'); return response.text(); })
     .then(source => {
-      for (const match of source.matchAll(/(?:^|\n)(\.primary-btn(?:\.[\w-]+)?(?::[^\n{]+)?)\s*\{([^}]+)\}/g)) {
+      for (const match of source.matchAll(/(?:^|\n)(\.awd-button.primary(?:\.[\w-]+)?(?::[^\n{]+)?)\s*\{([^}]+)\}/g)) {
         authoredRules.set(match[1].trim(), `${match[1].trim()} {${match[2]}}`);
       }
       renderSource();

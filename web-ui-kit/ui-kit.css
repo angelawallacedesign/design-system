@@ -67,8 +67,8 @@
 .kit-id { display: block; margin-bottom: 9px; overflow-wrap: anywhere; font-size: 12px; color: #505050; }
 .kit-row-link { font-size: 12px; }
 .kit-preview { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 14px; min-height: 100px; padding: 24px; border: 1px solid #e4e4e4; background: #fff; }
-.kit-preview--primary .primary-btn { white-space: nowrap; }
-.kit-preview--primary .primary-btn.small { margin: 0; }
+.kit-preview--primary .awd-button { white-space: nowrap; }
+.kit-preview--primary .awd-button.sm { margin: 0; }
 .kit-preview--cta { min-height: 160px; }
 .kit-preview--cta .cta-btn.xl { margin: 0; }
 .kit-preview--heading .section-heading { margin: 0; }

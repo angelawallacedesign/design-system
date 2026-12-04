@@ -77,7 +77,7 @@ export function createChart({ container, projects, onClose, onNavigate, projectB
     const destination = project.projectUrl ?? project.htmlInclude;
     if (destination) {
       const link = document.createElement("a");
-      link.className = "primary-btn small";
+      link.className = "awd-button primary sm";
       link.href = new URL(destination, projectBaseUrl).href;
       link.textContent = project.hasCaseStudy ? "View Case Study" : "View Project";
       link.addEventListener("click", (event) => {

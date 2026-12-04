@@ -107,69 +107,80 @@ a.utility {
   letter-spacing: 0.01em;
 }
 
-/* PRIMARY BUTTON */
-.primary-btn {
+/* =========================
+   AWD BUTTON — PRIMARY
+========================= */
+
+.awd-button.primary {
   appearance: none;
   background-color: var(--color-primary);
   border: 0;
-  padding: 12px 48px;
   font: inherit;
   text-decoration: none;
   cursor: pointer;
   color: var(--color-text-contrast);
   font-family: var(--font-serif);
-  font-size: 1.5rem;
   text-transform: uppercase;
 }
-.primary-btn:focus-visible {
+
+/* Sizes */
+
+.awd-button.primary.xl {
+  padding: 12px 48px;
+  font-size: 1.5rem;
+}
+
+.awd-button.primary.lg {
+  padding: 10px 40px;
+  font-size: 1.5rem;
+  display: inline-block;
+}
+
+.awd-button.primary.sm {
+  padding: 8px 10px;
+  background-color: #000;
+  color: white;
+  font-size: 1rem;
+  letter-spacing: 1px;
+  margin-top: 10px;
+  display: inline-block;
+  width: 180px;
+  text-align: center;
+}
+
+/* States */
+
+.awd-button.primary:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
   background-color: var(--theme-surface, #fff);
   color: var(--theme-text, #000);
 }
 
-.primary-btn:hover:not(:disabled) {
+.awd-button.primary:hover:not(:disabled) {
   color: var(--theme-text, #000);
   background-color: var(--theme-surface, #fff);
   box-shadow: 0 1px 2.4px rgba(0, 0, 0, 0.25);
 }
 
-.primary-btn:disabled {
+.awd-button.primary.sm:hover:not(:disabled) {
+  background-color: #fff;
+  color: #000;
+  filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.2));
+}
+
+.awd-button.primary:disabled {
   background-color: #DDDDDD;
   color: #707070;
   cursor: not-allowed;
 }
 
-.primary-btn.intro {
-  padding: 10px 40px;
-  font-size: 1.5rem;
-  display: inline-block;
-}
+/* Contextual layout */
 
-.primary-btn.small {
-  border: 0;
-    padding: 8px 10px;
-    background-color: #000;
-    color: white;
-    font-family: var(--font-serif);
-    text-transform: uppercase;
-    font-size: 1rem;
-    letter-spacing: 1px;
-    margin-top: 10px;
-    display: inline-block;
-    width: 180px;
-    text-align: center;
-}
-
-.primary-btn.small:hover {
-    background-color: #fff;
-    color: #000;
-    filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.2));
-}
-
-.media.about .primary-btn.small {
+.media.about .awd-button.primary.sm {
   margin-top: 0;
 }
+/* ----------- End AWD Button - Primary ----------- */
 
 .cta {
   font-size: 30px;
@@ -1225,8 +1236,8 @@ footer a {
 .project-card-thumb,
 .work-feature__media,
 .global-nav__button,
-.primary-btn,
-.primary-btn.small,
+.awd-button.primary,
+.awd-button.primary.sm,
 .cta__button {
   transition:
     background-color var(--motion-fast) var(--ease-standard),
@@ -1642,8 +1653,8 @@ body.is-layer-3-open > footer {
   height: 25px;
   background-color: var(--color-accent);
 
-  -webkit-mask-image: url('assets/icons/quote.svg');
-  mask-image: url('assets/icons/quote.svg');
+  -webkit-mask-image: url('../assets/icons/quote.svg');
+  mask-image: url('../assets/icons/quote.svg');
 
   -webkit-mask-size: contain;
   mask-size: contain;

@@ -1,6 +1,6 @@
 # Live component preview
 
-The homepage renders the production `.primary-btn` from `css/components.css`.
+The homepage renders the production `.awd-button.primary` from `css/components.css`.
 Its compact frame lives here; it does not reproduce the Pattern Inspector UI.
 
 - State controls apply shared CSS declarations for hover and focus, the existing

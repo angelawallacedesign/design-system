@@ -196,7 +196,7 @@ a.is-active {
 }
 
 /* PRIMARY BUTTON */
-.primary-btn {
+.awd-button.primary {
   appearance: none;
   background-color: #000;
   border: 0;
@@ -209,21 +209,21 @@ a.is-active {
   font-size: 1.5rem;
   text-transform: uppercase;
 }
-.primary-btn:focus-visible {
+.awd-button.primary:focus-visible {
   outline: 2px solid currentColor;
   outline-offset: 3px;
   background-color: #fff;
   color: #000;
 }
 
-.primary-btn:hover {
+.awd-button.primary:hover {
   color: #000;
   background-color: #fff;
   box-shadow: 0 1px 2.4px rgba(0, 0, 0, 0.25);
 }
 
 
-.primary-btn.small {
+.awd-button.primary.sm {
   border: 0;
     padding: 8px 10px;
     background-color: #000;
@@ -240,7 +240,7 @@ a.is-active {
 }
 
 
-.primary-btn.small:hover {
+.awd-button.primary.sm:hover {
     background-color: #fff;
     color: #000;
     filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.2));

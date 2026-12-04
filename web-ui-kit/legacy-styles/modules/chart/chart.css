@@ -55,9 +55,9 @@
 .chart-module__card img { display: block; width: 100%; max-width: 100%; height: auto; }
 .chart-module__card-content h2 { margin: 0 0 16px; font-size: 26px; }
 .chart-module__card-content p { line-height: 1.5; }
-.chart-module .primary-btn.small { appearance: none; display: inline-block; box-sizing: border-box; width: 180px; margin-top: 10px; padding: 8px 10px; border: 0; background-color: #000; color: #fff; font-family: var(--font-serif, "DM Serif Display", Georgia, serif); font-size: 1rem; font-weight: 400; letter-spacing: 1px; text-align: center; text-decoration: none; text-transform: uppercase; cursor: pointer; }
-.chart-module .primary-btn.small:hover { background-color: #fff; color: #000; filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.2)); }
-.chart-module .primary-btn.small:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; background-color: #fff; color: #000; }
+.chart-module .awd-button.primary.sm { appearance: none; display: inline-block; box-sizing: border-box; width: 180px; margin-top: 10px; padding: 8px 10px; border: 0; background-color: #000; color: #fff; font-family: var(--font-serif, "DM Serif Display", Georgia, serif); font-size: 1rem; font-weight: 400; letter-spacing: 1px; text-align: center; text-decoration: none; text-transform: uppercase; cursor: pointer; }
+.chart-module .awd-button.primary.sm:hover { background-color: #fff; color: #000; filter: drop-shadow(1px 1px 1px rgba(0, 0, 0, 0.2)); }
+.chart-module .awd-button.primary.sm:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; background-color: #fff; color: #000; }
 .chart-module__eyebrow { color: #d7154d; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 .chart-module__card-close { box-sizing: border-box; display: grid; place-items: center; width: 60px; height: 60px; padding: 12px; border-radius: 999px; background: #fff; color: #000; right: auto; }
 .chart-module__triangle { position: absolute; z-index: 1; opacity: 0; clip-path: inset(0 100% 0 0); transition: opacity 240ms ease, clip-path 240ms ease; pointer-events: none; }
